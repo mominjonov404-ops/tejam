@@ -1,0 +1,32 @@
+{
+  "name": "TEJAM - Isrofni kamaytiring",
+  "short_name": "TEJAM",
+  "description": "Oziq-ovqat isrofini kamaytiruvchi va hamyonbop xarid platformasi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6faf7",
+  "theme_color": "#16a34a",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "assets/icons/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
